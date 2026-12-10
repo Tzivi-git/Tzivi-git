@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="0.55" stop-color="#1c1450"/><stop offset="1" stop-color="#0b3b46"/></linearGradient>
+<linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9ff3e6"/></linearGradient>
+<linearGradient id="l1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="l2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="l3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24" stop-opacity="0"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<linearGradient id="l4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fb7185" stop-opacity="0"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.9"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="300" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="300" fill="url(#bg)"/>
+<circle cx="860" cy="150" r="190" fill="url(#glow)" opacity="0.25"/>
+<g fill="none" stroke-width="2.4" stroke-linecap="round">
+<path d="M520 40 C 640 40, 700 150, 860 150" stroke="url(#l1)"/>
+<path d="M480 110 C 620 110, 720 150, 860 150" stroke="url(#l2)"/>
+<path d="M470 190 C 640 190, 730 150, 860 150" stroke="url(#l3)"/>
+<path d="M520 262 C 650 262, 710 150, 860 150" stroke="url(#l4)"/>
+<path d="M600 20 C 700 90, 780 120, 860 150" stroke="url(#l2)" opacity="0.5"/>
+<path d="M600 285 C 700 220, 780 180, 860 150" stroke="url(#l1)" opacity="0.5"/>
+</g>
+<circle cx="860" cy="150" r="16" fill="#2dd4bf" opacity="0.25"><animate attributeName="r" values="14;26;14" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="860" cy="150" r="9" fill="#7ff5e6"/>
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" fill="#ffffff" opacity="0.10" font-size="46">
+<text x="700" y="70">&lt;/&gt;</text><text x="930" y="60">{ }</text><text x="740" y="268">01101</text><text x="915" y="250">#</text>
+</g>
+<text x="70" y="108" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="url(#nm)" letter-spacing="1">Tzivi Rotberd</text>
+<text x="72" y="154" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#2dd4bf" letter-spacing="3">FULL STACK DEVELOPER</text>
+<rect x="72" y="168" width="150" height="4" rx="2" fill="#8b5cf6"/><rect x="230" y="168" width="40" height="4" rx="2" fill="#fbbf24"/>
+<text x="70" y="206" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#e8ecff" opacity="1">Building end-to-end web applications<animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0.0000;0.0300;0.2200;0.2500;1.0000" dur="14s" repeatCount="indefinite"/></text><text x="70" y="206" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#e8ecff" opacity="0">From database design to pixel-perfect UI<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2500;0.2800;0.4700;0.5000;1.0000" dur="14s" repeatCount="indefinite"/></text><text x="70" y="206" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#e8ecff" opacity="0">Clean code  ·  Layered architecture<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5000;0.5300;0.7200;0.7500;1.0000" dur="14s" repeatCount="indefinite"/></text><text x="70" y="206" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#e8ecff" opacity="0">Real business value, every sprint<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.7500;0.7800;0.9700;1.0000;1.0000" dur="14s" repeatCount="indefinite"/></text>
+</g>
+</svg>
