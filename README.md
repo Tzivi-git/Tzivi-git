@@ -20,15 +20,72 @@ Building end-to-end web applications, from database design to polished interface
 
 I'm a Full Stack Developer and a Software Engineering graduate with high honors (GPA 94). I build complete systems, from the database and backend APIs to responsive, well-structured interfaces.
 
-I integrate quickly into existing projects with a deep understanding of the code, learn new tools and technologies independently, and keep looking for ways to improve existing solutions. I bring systems thinking, strong motivation and good teamwork, together with independence and a sense of responsibility.
+What defines how I work is the combination of three things: **fast integration** into existing projects with a deep understanding of the code, **independent learning** of new tools and technologies, and a constant drive to **improve existing solutions** rather than just maintain them. I bring systems thinking, strong motivation and good teamwork, together with independence and a sense of responsibility. Above all, I love learning, and I'm always looking for the next thing to understand and master.
 
 <div align="center">
 
-| **94** | **9** | **3** | **3** |
+| **94** | **9** | **3** | **15+** |
 |:---:|:---:|:---:|:---:|
-| Final GPA | Developers in my Agile team | End-to-end projects | Stacks: .NET, Python, Node.js |
+| Final GPA | Developers in my Agile team | Full stack ecosystems: .NET, Python, Node.js | Technologies I work with hands-on |
 
 </div>
+
+<br/>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=What%20I%20Do&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="What I Do" />
+
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Backend Development**
+
+Designing and building server-side systems and REST APIs in **C# and .NET**, **Python (Flask)** and **Node.js**, with clean separation between controllers, services and data access.
+
+</td>
+<td width="33%" valign="top">
+
+**Frontend Development**
+
+Building structured, responsive interfaces in **Angular** and **React** with **TypeScript**, reactive forms, component libraries and state management, implemented faithfully from design files.
+
+</td>
+<td width="33%" valign="top">
+
+**Data and Persistence**
+
+Modeling and querying relational data in **Oracle, SQL Server, MySQL and SQLite**, using ORMs such as **EF Core** and **SQLAlchemy**, and working with **Redis** for caching.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Architecture and Design**
+
+Working in **layered architecture** with **Dependency Injection**, writing code that is readable, testable and easy to extend without breaking what already exists.
+
+</td>
+<td width="33%" valign="top">
+
+**Security and Access**
+
+Implementing **JWT** authentication, password hashing with **Bcrypt**, and multi-level permissions enforced on both the server and the client.
+
+</td>
+<td width="33%" valign="top">
+
+**Teamwork and Delivery**
+
+Working in **Agile** teams: sprints, a branch per task, pull requests and **code review**, and turning review comments into better code.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -50,163 +107,21 @@ I integrate quickly into existing projects with a deep understanding of the code
 
 </div>
 
-**Practices:** Agile, Code Review, Layered Architecture, Dependency Injection &nbsp;·&nbsp; **Also:** EF Core, LINQ, PrimeNG, WinForms
+**Practices:** Agile, Code Review, Layered Architecture, Dependency Injection &nbsp;·&nbsp; **Also:** EF Core, LINQ, PrimeNG, SQLAlchemy, WinForms
 
 <br/>
 
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Experience&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Experience" />
-
-</div>
-
-### Full Stack Developer (Practicum) &nbsp;|&nbsp; Israel Ministry of Education
-<sub>08/2026 – 11/2026 &nbsp;·&nbsp; 3 months &nbsp;·&nbsp; Agile team of 9 developers</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Client side**
-- Built features in **Angular** and **TypeScript** with **PrimeNG** components
-- **Reactive Forms** and state management with **Signals**
-- Implemented screens from **Figma** designs
-- Extended shared team components without affecting existing screens
-
-</td>
-<td width="50%" valign="top">
-
-**Server side**
-- Developed endpoints in **.NET Web API** and **C#**
-- Layered architecture: Controller, Service, Repository, with **Dependency Injection**
-- Tested APIs in **Swagger**
-- **LINQ** queries in **EF Core** against **Oracle**, including LEFT JOINs across multiple tables
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Caching**
-- Worked with a **Redis** cache: reading lists, registering them in the lists mechanism and refreshing stale data structures
-
-</td>
-<td width="50%" valign="top">
-
-**Team workflow**
-- Sprints in **Azure DevOps**
-- A Git branch per task
-- **Pull Requests** and **Code Review**, fixing code according to review comments
-
-</td>
-</tr>
-</table>
+#### How the pieces fit together
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="32" height="32" alt="Angular" title="Angular"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" title="C#"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="32" height="32" alt=".NET" title=".NET"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="32" height="32" alt="Oracle" title="Oracle"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="32" height="32" alt="Redis" title="Redis"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" width="32" height="32" alt="Azure DevOps" title="Azure DevOps"/>
+| Client | | Server | | Data |
+|:---:|:---:|:---:|:---:|:---:|
+| **Angular** | &rarr; | **.NET Web API, C#** | &rarr; | Oracle, SQL Server, with **Redis** caching |
+| **Angular** | &rarr; | **Python, Flask** | &rarr; | SQLite, through SQLAlchemy |
+| **React**, Redux Toolkit | &rarr; | **Node.js** | &rarr; | Relational and cache layers as the system requires |
 
 </div>
-
-
-#### Architecture
-
-```mermaid
-flowchart LR
-    A([Angular Client]) -->|HTTP| B[Controller]
-    B --> C[Service]
-    C --> D[Repository]
-    D --> E[(Oracle)]
-    C -.-> F[(Redis)]
-    classDef ui fill:#1e3a5f,stroke:#1e3a5f,color:#fff;
-    classDef api fill:#0f766e,stroke:#0f766e,color:#fff;
-    classDef data fill:#334155,stroke:#334155,color:#fff;
-    class A ui
-    class B,C,D api
-    class E,F data
-```
-
-<br/>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Selected%20Projects&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Selected Projects" />
-
-</div>
-
-### Recipe Sharing Platform
-<sub>Full stack &nbsp;·&nbsp; Angular 17, Python (Flask), SQLAlchemy, SQLite</sub>
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="32" height="32" alt="Angular 17" title="Angular 17"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="32" height="32" alt="Flask" title="Flask"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" width="32" height="32" alt="SQLAlchemy" title="SQLAlchemy"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"/>
-
-</div>
-
-
-A platform for sharing recipes, with real-time matching and ranking.
-
-- **Backend:** Python and Flask in an object-oriented design with inheritance, and SQLAlchemy (ORM) over SQLite
-- **Security:** JWT authentication, Bcrypt password hashing, and three permission levels enforced with decorators on the server and Angular Guards on the client
-- **Frontend:** Angular 17 and TypeScript with Reactive Forms and HttpClient
-- **Algorithms:** a real-time match-scoring and ranking algorithm using Python Sets
-- **Media:** an automatic image-processing pipeline with Pillow
-
-<details>
-<summary><b>Authentication flow (simplified)</b></summary>
-
-```mermaid
-sequenceDiagram
-    participant C as Angular Client
-    participant S as Flask Server
-    participant D as SQLite
-    C->>S: Login request
-    S->>D: Fetch user
-    D-->>S: User and hashed password
-    S->>S: Verify password with Bcrypt
-    S-->>C: JWT
-    C->>S: Request with JWT
-    S->>S: Check permission level (decorator)
-    S-->>C: Response
-```
-
-</details>
-
-<br/>
-
-### Grants Management System
-<sub>Full stack &nbsp;·&nbsp; React, Redux Toolkit, Node.js</sub>
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="32" height="32" alt="React" title="React"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="32" height="32" alt="Redux Toolkit" title="Redux Toolkit"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" title="JavaScript"/>
-
-</div>
-
-
-A system for managing grants, with eligibility logic that updates in real time.
-
-- **Frontend:** React, with state managed by Redux Toolkit
-- **Backend:** Node.js
-- **Logic:** eligibility rules implemented with real-time optimization
-
-<br/>
-
-### Automation CLI Tool
-<sub>Command line &nbsp;·&nbsp; .NET, C#</sub>
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" title="C#"/>&nbsp;&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="32" height="32" alt=".NET" title=".NET"/>
-
-</div>
-
-
-A command-line tool that automates repetitive workflows.
-
-- Built with **System.CommandLine** and packaged as a tool
-- Interactive **Wizard** for guided usage
-- Path **validation logic**
 
 <br/>
 
@@ -218,17 +133,66 @@ A command-line tool that automates repetitive workflows.
 
 <div align="center">
 
-| Understand | Design | Build | Improve |
-|:---:|:---:|:---:|:---:|
-| Requirements first, then the code | Layered architecture and clear separation | Clean, readable, maintainable code | Code review and continuous refinement |
+**Understand** &nbsp;&rarr;&nbsp; **Design** &nbsp;&rarr;&nbsp; **Build** &nbsp;&rarr;&nbsp; **Review** &nbsp;&rarr;&nbsp; **Deliver and learn**
 
 </div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Principles**
+
+- Understand the problem before writing the code
+- Prefer clear, maintainable structure over quick shortcuts
+- Extend shared components without affecting existing screens
+- Treat code review as a way to learn, not just to approve
+
+</td>
+<td width="50%" valign="top">
+
+**Habits**
+
+- A Git branch per task, with small, reviewable pull requests
+- API testing in Swagger and Postman before the client depends on it
+- Implementing interfaces precisely from Figma designs
+- Learning each new tool by using it on something real
+
+</td>
+</tr>
+</table>
 
 <br/>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Education&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Education" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Where%20I%20Am%20Heading&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Where I Am Heading" />
+
+</div>
+
+> **I want to keep growing.** Learning is at the center of how I work: I want to learn more, understand things more deeply, and keep expanding what I know, every day. My current skills are a strong foundation, and I'm deliberately building on them.
+
+<div align="center">
+
+| Today | | Next | | Beyond |
+|:---:|:---:|:---:|:---:|:---:|
+| **Full Stack foundations**<br/>.NET, Angular, Python, React | &rarr; | **Deeper engineering**<br/>Architecture, system design, code quality | &rarr; | **Broader horizons**<br/>Cloud, scalability, intelligent systems |
+
+</div>
+
+| Focus area | What I want to develop |
+|:--|:--|
+| **Continuous learning** | Staying curious and learning new technologies, tools and approaches independently, and turning each one into hands-on experience |
+| **System design** | Moving from implementing features to designing scalable, well-structured systems, building on my training in algorithms and data structures |
+| **Cloud and DevOps** | Going deeper with AWS, Docker and Linux, which I know from my studies, and turning them into hands-on production experience |
+| **AI and Machine Learning** | Applying my AI and Machine Learning training, and learning how intelligent features fit into real products |
+| **Code quality** | Strengthening testing and design practices, and growing through continuous code review |
+
+<br/>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Education%20and%20Training&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Education and Training" />
 
 </div>
 
@@ -238,31 +202,13 @@ A command-line tool that automates repetitive workflows.
 | **Additional training** | Algorithms and Data Structures &nbsp;·&nbsp; Operating Systems and Data Communications &nbsp;·&nbsp; AI and Machine Learning &nbsp;·&nbsp; Business English |
 | **Languages** | Hebrew (native) &nbsp;·&nbsp; English (advanced) |
 
-#### Path
-
-```mermaid
-flowchart LR
-    A["SALD Examinations<br/>2020 - 2024"] --> B["Software Engineering, Mahat<br/>2024 - 2026, GPA 94"]
-    B --> C["Practicum, Ministry of Education<br/>08/2026 - 11/2026"]
-    C --> D(["Next: Full Stack role"])
-    classDef a fill:#334155,stroke:#334155,color:#fff;
-    classDef b fill:#1e3a5f,stroke:#1e3a5f,color:#fff;
-    classDef c fill:#0f766e,stroke:#0f766e,color:#fff;
-    classDef d fill:#14b8a6,stroke:#14b8a6,color:#0f172a;
-    class A a
-    class B b
-    class C c
-    class D d
-```
-
 <br/>
 
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Get%20in%20Touch&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Get in Touch" />
 
-
-I'm open to Full Stack opportunities and always glad to talk about technology.
+I'm looking for a Full Stack role in a team where I can contribute from day one, keep learning, and take on growing responsibility.
 
 [tzivi65@gmail.com](mailto:tzivi65@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [GitHub](https://github.com/Tzivi-git) &nbsp;&nbsp;|&nbsp;&nbsp; [Portfolio](https://YOUR-PORTFOLIO-LINK)
 
