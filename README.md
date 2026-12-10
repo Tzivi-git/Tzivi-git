@@ -6,8 +6,6 @@
 
 Building end-to-end web applications, from database design to polished interfaces.
 
-[Email](mailto:tzivi65@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [GitHub](https://github.com/Tzivi-git) &nbsp;&nbsp;|&nbsp;&nbsp; [Portfolio](https://YOUR-PORTFOLIO-LINK)
-
 </div>
 
 <br/>
