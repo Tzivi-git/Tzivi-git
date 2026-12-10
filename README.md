@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,55:1e3a5f,100:0f766e&text=Tzivi%20Rotberd&fontColor=f8fafc&fontSize=56&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=22&descAlignY=60&descColor=99f6e4&animation=fadeIn" alt="Tzivi Rotberd, Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&height=40&lines=Full+Stack+Developer;End-to-end+web+applications;Clean+code.+Layered+architecture.;.NET%2C+Angular%2C+Python%2C+React%2C+Node.js" alt="Typing animation" />
+**.NET &nbsp;·&nbsp; Angular &nbsp;·&nbsp; Python &nbsp;·&nbsp; React &nbsp;·&nbsp; Node.js**
 
 Building end-to-end web applications, from database design to polished interfaces.
 
@@ -12,9 +12,11 @@ Building end-to-end web applications, from database design to polished interface
 
 <br/>
 
----
+<div align="center">
 
-## About
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=About&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="About" />
+
+</div>
 
 I'm a Full Stack Developer and a Software Engineering graduate with high honors (GPA 94). I build complete systems, from the database and backend APIs to responsive, well-structured interfaces.
 
@@ -30,9 +32,11 @@ I integrate quickly into existing projects with a deep understanding of the code
 
 <br/>
 
----
+<div align="center">
 
-## Technical Skills
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Technical%20Skills&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Technical Skills" />
+
+</div>
 
 <div align="center">
 
@@ -50,9 +54,11 @@ I integrate quickly into existing projects with a deep understanding of the code
 
 <br/>
 
----
+<div align="center">
 
-## Experience
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Experience&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Experience" />
+
+</div>
 
 ### Full Stack Developer (Practicum) &nbsp;|&nbsp; Israel Ministry of Education
 <sub>08/2026 – 11/2026 &nbsp;·&nbsp; 3 months &nbsp;·&nbsp; Agile team of 9 developers</sub>
@@ -122,9 +128,11 @@ flowchart LR
 
 <br/>
 
----
+<div align="center">
 
-## Selected Projects
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Selected%20Projects&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Selected Projects" />
+
+</div>
 
 ### Recipe Sharing Platform
 <sub>Full stack &nbsp;·&nbsp; Angular 17, Python (Flask), SQLAlchemy, SQLite</sub>
@@ -143,6 +151,26 @@ A platform for sharing recipes, with real-time matching and ranking.
 - **Frontend:** Angular 17 and TypeScript with Reactive Forms and HttpClient
 - **Algorithms:** a real-time match-scoring and ranking algorithm using Python Sets
 - **Media:** an automatic image-processing pipeline with Pillow
+
+<details>
+<summary><b>Authentication flow (simplified)</b></summary>
+
+```mermaid
+sequenceDiagram
+    participant C as Angular Client
+    participant S as Flask Server
+    participant D as SQLite
+    C->>S: Login request
+    S->>D: Fetch user
+    D-->>S: User and hashed password
+    S->>S: Verify password with Bcrypt
+    S-->>C: JWT
+    C->>S: Request with JWT
+    S->>S: Check permission level (decorator)
+    S-->>C: Response
+```
+
+</details>
 
 <br/>
 
@@ -182,9 +210,11 @@ A command-line tool that automates repetitive workflows.
 
 <br/>
 
----
+<div align="center">
 
-## How I Work
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=How%20I%20Work&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="How I Work" />
+
+</div>
 
 <div align="center">
 
@@ -196,9 +226,11 @@ A command-line tool that automates repetitive workflows.
 
 <br/>
 
----
+<div align="center">
 
-## Education
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Education&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Education" />
+
+</div>
 
 | | |
 |:--|:--|
@@ -206,13 +238,29 @@ A command-line tool that automates repetitive workflows.
 | **Additional training** | Algorithms and Data Structures &nbsp;·&nbsp; Operating Systems and Data Communications &nbsp;·&nbsp; AI and Machine Learning &nbsp;·&nbsp; Business English |
 | **Languages** | Hebrew (native) &nbsp;·&nbsp; English (advanced) |
 
-<br/>
+#### Path
 
----
+```mermaid
+flowchart LR
+    A["SALD Examinations<br/>2020 - 2024"] --> B["Software Engineering, Mahat<br/>2024 - 2026, GPA 94"]
+    B --> C["Practicum, Ministry of Education<br/>08/2026 - 11/2026"]
+    C --> D(["Next: Full Stack role"])
+    classDef a fill:#334155,stroke:#334155,color:#fff;
+    classDef b fill:#1e3a5f,stroke:#1e3a5f,color:#fff;
+    classDef c fill:#0f766e,stroke:#0f766e,color:#fff;
+    classDef d fill:#14b8a6,stroke:#14b8a6,color:#0f172a;
+    class A a
+    class B b
+    class C c
+    class D d
+```
+
+<br/>
 
 <div align="center">
 
-## Get in Touch
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0f172a,60:1e3a5f,100:0f766e&text=Get%20in%20Touch&fontColor=f8fafc&fontSize=20&fontAlignY=52" alt="Get in Touch" />
+
 
 I'm open to Full Stack opportunities and always glad to talk about technology.
 
